@@ -73,6 +73,17 @@ def local_brief(source):
             "whyKeep": source.get("whyAdvantageous") or "", "insights": source.get("keyInsights") or []}
 
 
+def generate_json(model, key, instruction, evidence, schema):
+    payload = {"systemInstruction": {"parts": [{"text": instruction}]},
+               "contents": [{"parts": [{"text": json.dumps(evidence, ensure_ascii=False)}]}],
+               "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema}}
+    request = Request("https://generativelanguage.googleapis.com/v1beta/models/" + quote(model, safe="") + ":generateContent",
+                      data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    with urlopen(request, timeout=60) as response:
+        parts = json.load(response)["candidates"][0]["content"]["parts"]
+    return json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
+
+
 def enrich(source, model, key):
     fields = {k: {"type": "STRING"} for k in BRIEF_FIELDS[:3]}
     fields.update({k: {"type": "ARRAY", "items": {"type": "STRING"}} for k in BRIEF_FIELDS[3:]})
@@ -83,14 +94,7 @@ def enrich(source, model, key):
                    "Leave unsupported fields empty. Do not invent benchmarks, quotations or novelty.")
     evidence = {k: source.get(k) for k in ("title", "url", "summary", "annotation", "whatIsIt", "whyAdvantageous", "keyInsights")}
     evidence["excerpt"] = source["source"][:16000]
-    payload = {"systemInstruction": {"parts": [{"text": instruction}]},
-               "contents": [{"parts": [{"text": json.dumps(evidence, ensure_ascii=False)}]}],
-               "generationConfig": {"responseMimeType": "application/json", "responseSchema": {"type": "OBJECT", "properties": fields, "required": list(fields)}}}
-    request = Request("https://generativelanguage.googleapis.com/v1beta/models/" + quote(model, safe="") + ":generateContent",
-                      data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
-    with urlopen(request, timeout=60) as response:
-        parts = json.load(response)["candidates"][0]["content"]["parts"]
-    result = json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
+    result = generate_json(model, key, instruction, evidence, {"type": "OBJECT", "properties": fields, "required": list(fields)})
     if not all(isinstance(result.get(k), str) for k in BRIEF_FIELDS[:3]) or not all(isinstance(result.get(k), list) and all(isinstance(s, str) for s in result[k]) for k in BRIEF_FIELDS[3:]):
         raise ValueError("Invalid research brief")
     result = {k: result[k] for k in BRIEF_FIELDS}
@@ -123,7 +127,7 @@ def build(root, key=None, model="gemini-flash-latest", limit=12, analyze=enrich)
     for path, source in sorted(sources.items(), key=lambda pair: str(pair[1].get("created") or pair[1].get("date") or ""), reverse=True):
         cached = old.get(path, {})
         brief = cached if cached.get("sourceSha") == source["sha"] else local_brief(source)
-        if key and (not brief.get("model") or brief["model"] != model) and attempts < limit and source.get("captureStage") != "queued":
+        if key and (not brief.get("model") or brief["model"] != model) and attempts < limit and source.get("captureStage") not in {"queued", "queuedEdited"}:
             attempts += 1
             try:
                 brief = analyze(source, model, key)
