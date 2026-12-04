@@ -16,5 +16,5 @@ Large language models (LLMs) increasingly rely on long-context modeling for task
 - [Massive Supervised Fine-tuning Experiments Reveal How Data, Layer, and Training Factors Shape LLM Alignment Quality](notes-research-papers-2026-05-02-c2c0be51-massiv-1c614885dc.md) · language models, reasoning
 - [VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models](notes-research-papers-2026-06-18-45058221-vibeth-f0246fa9b8.md) · language models, reasoning
 - [Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning](notes-research-papers-2026-07-24-36009905-toward-1565501e9e.md) · language models, reasoning
-- [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · language models, reasoning
+- [Physics of Language Models: Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · language models, reasoning
 - [How to Deploy an SLM on Cloud Run and Scale to Zero](notes-articles-2025-10-31-eaa149ad-how-to-deploy-684f7e669d.md) · language models

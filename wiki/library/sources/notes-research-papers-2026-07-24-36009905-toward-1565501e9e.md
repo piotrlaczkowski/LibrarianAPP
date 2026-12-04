@@ -16,5 +16,5 @@ Fine-tuning LLMs to inject new knowledge faces a critical challenge: LLMs can qu
 - [Glyph: Scaling Context Windows via Visual-Text Compression](notes-articles-2025-11-01-c4c9c8ab-glyph-scaling-b23dbca430.md) · language models, reasoning
 - [Solving a Million-Step LLM Task with Zero Errors](notes-research-papers-2025-11-21-5d2adf6e-solvin-801c3e91fb.md) · language models, reasoning
 - [VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models](notes-research-papers-2026-06-18-45058221-vibeth-f0246fa9b8.md) · language models, reasoning
-- [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · language models, reasoning
+- [Physics of Language Models: Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · language models, reasoning
 - [How to Deploy an SLM on Cloud Run and Scale to Zero](notes-articles-2025-10-31-eaa149ad-how-to-deploy-684f7e669d.md) · language models

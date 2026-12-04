@@ -17,4 +17,4 @@ of the Distribution-based Localisation and Inverse Cardinality Weighting heurist
 - [Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity](notes-research-papers-2025-11-08-8204a8d7-verbal-c22e4b8783.md) · ai ml, framework, language models
 - [From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profi](notes-research-papers-2025-11-08-d3f9f071-from-f-a8cd0940d5.md) · ai ml, framework, language models
 - [No-Human in the Loop: Agentic Evaluation at Scale for Recommendation](notes-research-papers-2025-11-10-a8afab7e-no-hum-36fe296f98.md) · ai ml, framework, language models
-- [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · ai ml, framework, language models
+- [Physics of Language Models: Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · ai ml, framework, language models

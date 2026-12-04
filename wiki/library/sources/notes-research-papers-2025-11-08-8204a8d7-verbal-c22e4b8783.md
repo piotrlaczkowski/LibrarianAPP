@@ -17,4 +17,4 @@ Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity. Unl
 - [From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profi](notes-research-papers-2025-11-08-d3f9f071-from-f-a8cd0940d5.md) · ai ml, framework, language models
 - [No-Human in the Loop: Agentic Evaluation at Scale for Recommendation](notes-research-papers-2025-11-10-a8afab7e-no-hum-36fe296f98.md) · ai ml, framework, language models
 - [LLMs for LLMs: A Structured Prompting Methodology for Long Legal Documents](notes-research-papers-2026-06-03-49122a2f-llms-f-7e87e23041.md) · ai ml, framework, language models
-- [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · ai ml, framework, language models
+- [Physics of Language Models: Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · ai ml, framework, language models

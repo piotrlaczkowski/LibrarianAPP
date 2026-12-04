@@ -1,6 +1,6 @@
 # Research library
 
-111 sources · 33 topics · [Ingestion log](log.md)
+111 sources · 40 topics · [Ingestion log](log.md)
 
 ## Topics
 
@@ -26,15 +26,22 @@
 - [article](topics/article-84393add8c.md) (1)
 - [autoregressive](topics/autoregressive-44b2d496ab.md) (1)
 - [chat](topics/chat-31e06f7d89.md) (1)
+- [context free grammars](topics/context-free-grammars-07442bdbed.md) (1)
 - [diffusion](topics/diffusion-151014a3ae.md) (1)
+- [embeddings](topics/embeddings-302049d755.md) (1)
 - [graphrag](topics/graphrag-f0f8d2e716.md) (1)
 - [imagegen](topics/imagegen-06cd8c0878.md) (1)
 - [legal](topics/legal-a708df92c9.md) (1)
+- [linear probing](topics/linear-probing-36feea8f8e.md) (1)
+- [mechanistic interpretability](topics/mechanistic-interpretability-7b04d5e9e6.md) (1)
 - [observability](topics/observability-58ee00072e.md) (1)
 - [platform](topics/platform-d294fcce0c.md) (1)
+- [positional embeddings](topics/positional-embeddings-7c13185e9e.md) (1)
 - [prompt](topics/prompt-cf07194ee2.md) (1)
 - [rag](topics/rag-a3e6900530.md) (1)
+- [research](topics/research-66f62d1807.md) (1)
 - [slms](topics/slms-307443fab9.md) (1)
+- [transformer attention](topics/transformer-attention-80aa86c13b.md) (1)
 - [unclassified](topics/unclassified-6c53159145.md) (1)
 - [xxx](topics/xxx-cd2eb0837c.md) (1)
 
@@ -43,7 +50,7 @@
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md)
 - [System One models Are Not Better Rerankers](sources/notes-research-papers-2026-11-01-b35dca1a-system-2049d5f5f7.md)
 - [GitHub - bilawalsidhu/gods-eye-view: A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.](sources/notes-code-repositories-2026-08-29-d7f51632-gith-4478ba849f.md)
-- [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](sources/notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md)
+- [Physics of Language Models: Learning Hierarchical Language Structures](sources/notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md)
 - [Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning](sources/notes-research-papers-2026-07-24-36009905-toward-1565501e9e.md)
 - [GitHub - UnlikedOne/diffuse: Private, decentralized LLM inference. Models run across peer machines;](sources/notes-code-repositories-2026-07-14-799fe145-gith-3614297b04.md)
 - [GitHub - teamchong/pxpipe: cut Fable 5 token usage by rendering text context as images](sources/notes-code-repositories-2026-07-14-591082c0-gith-92b8b46599.md)

@@ -13,4 +13,4 @@ We present TabPFN, a trained Transformer that can do supervised classification f
 ## Related sources
 
 - [Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](notes-research-papers-2025-11-04-b5c64348-relati-a6d5813299.md) · transformers
-- [Physics of Language Models: Part 1, Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · transformers
+- [Physics of Language Models: Learning Hierarchical Language Structures](notes-research-papers-2026-07-24-ce49c46f-physic-450210c4a2.md) · transformers

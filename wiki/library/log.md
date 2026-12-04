@@ -113,3 +113,7 @@
 - Towards Mechanistically Understanding Why Memorized Knowledge Fails to Generalize in Large Language Model Finetuning · notes/research-papers/2026-07-24-36009905-towards-mechanistically-understanding-why-memorize.md
 - Physics of Language Models: Part 1, Learning Hierarchical Language Structures · notes/research-papers/2026-07-24-CE49C46F-physics-of-language-models-part-1-learning-hierarc.md
 - System One models Are Not Better Rerankers · notes/research-papers/2026-11-01-B35DCA1A-system-one-models-are-not-better-rerankers.md
+
+## 2026-12-04 17:24 UTC
+
+- Physics of Language Models: Learning Hierarchical Language Structures · notes/research-papers/2026-07-24-CE49C46F-physics-of-language-models-part-1-learning-hierarc.md
