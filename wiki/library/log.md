@@ -117,3 +117,7 @@
 ## 2026-12-04 17:24 UTC
 
 - Physics of Language Models: Learning Hierarchical Language Structures · notes/research-papers/2026-07-24-CE49C46F-physics-of-language-models-part-1-learning-hierarc.md
+
+## 2026-12-04 17:28 UTC
+
+- LLMs Corrupt Your Documents When You Delegate · notes/research-papers/2026-05-03-E52FD457-llms-corrupt-your-documents-when-you-delegate.md

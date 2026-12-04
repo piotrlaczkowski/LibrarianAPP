@@ -1250,15 +1250,43 @@
     "whyKeep": ""
   },
   "notes/research-papers/2026-05-03-E52FD457-llms-corrupt-your-documents-when-you-delegate.md": {
-    "contribution": "",
-    "insights": [],
-    "model": null,
-    "sourceSha": "9b55bb1a96a4e92e98a1bdfddc9832d07a4928c4",
-    "summary": "LLMs Corrupt Your Documents When You Delegate\n\n...",
-    "topics": [
-      "language models"
+    "contribution": "A research paper that investigates document corruption risks in delegating document processing tasks to large language models.",
+    "evidence": [],
+    "guide": {
+      "addedValue": "",
+      "method": "The concrete method is not detailed in the provided excerpt.",
+      "nextSteps": [
+        "Suggested action: Retrieve the complete text of arXiv:2604.15597v1 to evaluate the authors' methodology and experimental findings.",
+        "Suggested action: Audit existing LLM document transformation pipelines to identify potential silent modifications or corruptions."
+      ],
+      "openQuestions": [
+        "Which specific document transformation tasks trigger corruption behaviors in LLMs?",
+        "What mitigation strategies or verification protocols prevent document corruption during delegation?"
+      ],
+      "problem": "Document corruption occurring when tasks are delegated to large language models without adequate verification."
+    },
+    "insights": [
+      "The paper identifies document corruption as a failure mode when delegating workflows to large language models.",
+      "The specific corruption mechanisms, baselines, and evaluation criteria are not detailed in the supplied excerpt.",
+      "Delegation of document manipulation requires systematic auditing to prevent unintentional content corruption."
     ],
-    "whyKeep": ""
+    "limitations": [
+      "The source excerpt provides only the title and URL, omitting the methodology, quantitative findings, and experimental conditions.",
+      "Claims regarding the nature and extent of document corruption remain unverified from the provided excerpt text alone."
+    ],
+    "model": "gemini-flash-latest",
+    "sourceSha": "0292a9a04c097d10ddc50a36bca162f7790a8b18",
+    "summary": "This research paper investigates document corruption risks that occur when delegating tasks to large language models. The provided excerpt includes only the title and bibliographic link, signaling a study on failure modes in automated document manipulation without providing full text. Specific experimental results and methodologies cannot be independently verified from the excerpt alone.",
+    "topics": [
+      "ai safety",
+      "document processing",
+      "language models",
+      "large language models",
+      "paper",
+      "research",
+      "task delegation"
+    ],
+    "whyKeep": "Identifying corruption modes in delegated LLM tasks addresses critical reliability and data integrity concerns in automated document management workflows. It highlights the risk profiles practitioners face when automating document handling without oversight mechanisms. Detailed comparative benefits cannot be verified due to the omitted source body."
   },
   "notes/research-papers/2026-06-03-49122A2F-llms-for-llms-a-structured-prompting-methodology-f.md": {
     "contribution": "",
