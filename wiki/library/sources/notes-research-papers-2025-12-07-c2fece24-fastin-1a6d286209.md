@@ -13,4 +13,3 @@ We’re on a journey to advance and democratize artificial intelligence through 
 ## Related sources
 
 - [HuMo \[Local\] - a Hugging Face Space by alexnasa](notes-research-papers-2025-12-04-580f2a95-humo-l-210c5d9664.md) · research paper
-- [2611.31195](notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md) · research paper

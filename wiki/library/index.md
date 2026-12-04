@@ -1,6 +1,6 @@
 # Research library
 
-112 sources · 45 topics · [Ingestion log](log.md)
+112 sources · 50 topics · [Ingestion log](log.md)
 
 ## Topics
 
@@ -16,13 +16,13 @@
 - [reasoning](topics/reasoning-0c4d01e81b.md) (6)
 - [fine tuning](topics/fine-tuning-e9d7ac6584.md) (4)
 - [genai](topics/genai-c46a930815.md) (4)
+- [inference](topics/inference-925733dafd.md) (4)
 - [computer vision](topics/computer-vision-c1c77e5bab.md) (3)
-- [inference](topics/inference-925733dafd.md) (3)
-- [research paper](topics/research-paper-a94f476398.md) (3)
 - [transformers](topics/transformers-ad9b0702bc.md) (3)
 - [general](topics/general-0feae16d55.md) (2)
 - [information](topics/information-dea7111a84.md) (2)
 - [research](topics/research-66f62d1807.md) (2)
+- [research paper](topics/research-paper-a94f476398.md) (2)
 - [agent memory](topics/agent-memory-05e5457002.md) (1)
 - [ai safety](topics/ai-safety-ce6d9dec5d.md) (1)
 - [article](topics/article-84393add8c.md) (1)
@@ -32,6 +32,7 @@
 - [diffusion](topics/diffusion-151014a3ae.md) (1)
 - [document processing](topics/document-processing-66a16477af.md) (1)
 - [embeddings](topics/embeddings-302049d755.md) (1)
+- [flow matching](topics/flow-matching-13c72e5066.md) (1)
 - [graphrag](topics/graphrag-f0f8d2e716.md) (1)
 - [imagegen](topics/imagegen-06cd8c0878.md) (1)
 - [large language models](topics/large-language-models-3e6d81a1a7.md) (1)
@@ -44,15 +45,19 @@
 - [positional embeddings](topics/positional-embeddings-7c13185e9e.md) (1)
 - [prompt](topics/prompt-cf07194ee2.md) (1)
 - [rag](topics/rag-a3e6900530.md) (1)
+- [real time inference](topics/real-time-inference-e33c3e93f3.md) (1)
+- [robot manipulation](topics/robot-manipulation-6cd9e8358f.md) (1)
 - [slms](topics/slms-307443fab9.md) (1)
 - [task delegation](topics/task-delegation-c75aed4c0e.md) (1)
 - [transformer attention](topics/transformer-attention-80aa86c13b.md) (1)
 - [unclassified](topics/unclassified-6c53159145.md) (1)
+- [visuomotor control](topics/visuomotor-control-c5a6140990.md) (1)
+- [world action models](topics/world-action-models-a75a36a572.md) (1)
 - [xxx](topics/xxx-cd2eb0837c.md) (1)
 
 ## Sources
 
-- [2611.31195](sources/notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md)
+- [VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control](sources/notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md)
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md)
 - [System One models Are Not Better Rerankers](sources/notes-research-papers-2026-11-01-b35dca1a-system-2049d5f5f7.md)
 - [GitHub - bilawalsidhu/gods-eye-view: A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.](sources/notes-code-repositories-2026-08-29-d7f51632-gith-4478ba849f.md)
