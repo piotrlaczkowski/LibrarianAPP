@@ -121,3 +121,7 @@
 ## 2026-12-04 17:28 UTC
 
 - LLMs Corrupt Your Documents When You Delegate · notes/research-papers/2026-05-03-E52FD457-llms-corrupt-your-documents-when-you-delegate.md
+
+## 2026-12-04 18:39 UTC
+
+- 2611.31195 · notes/sources/9b82809b-f329-4018-960d-7e798ce0011b.md

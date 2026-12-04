@@ -13,3 +13,4 @@ Create videos by providing a text description and optional reference images. The
 ## Related sources
 
 - [fastino/gliner2-base-v1 · Hugging Face](notes-research-papers-2025-12-07-c2fece24-fastin-1a6d286209.md) · research paper
+- [2611.31195](notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md) · research paper

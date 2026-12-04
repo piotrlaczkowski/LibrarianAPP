@@ -1,6 +1,6 @@
 # Research library
 
-111 sources · 45 topics · [Ingestion log](log.md)
+112 sources · 45 topics · [Ingestion log](log.md)
 
 ## Topics
 
@@ -18,11 +18,11 @@
 - [genai](topics/genai-c46a930815.md) (4)
 - [computer vision](topics/computer-vision-c1c77e5bab.md) (3)
 - [inference](topics/inference-925733dafd.md) (3)
+- [research paper](topics/research-paper-a94f476398.md) (3)
 - [transformers](topics/transformers-ad9b0702bc.md) (3)
 - [general](topics/general-0feae16d55.md) (2)
 - [information](topics/information-dea7111a84.md) (2)
 - [research](topics/research-66f62d1807.md) (2)
-- [research paper](topics/research-paper-a94f476398.md) (2)
 - [agent memory](topics/agent-memory-05e5457002.md) (1)
 - [ai safety](topics/ai-safety-ce6d9dec5d.md) (1)
 - [article](topics/article-84393add8c.md) (1)
@@ -52,6 +52,7 @@
 
 ## Sources
 
+- [2611.31195](sources/notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md)
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md)
 - [System One models Are Not Better Rerankers](sources/notes-research-papers-2026-11-01-b35dca1a-system-2049d5f5f7.md)
 - [GitHub - bilawalsidhu/gods-eye-view: A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.](sources/notes-code-repositories-2026-08-29-d7f51632-gith-4478ba849f.md)
