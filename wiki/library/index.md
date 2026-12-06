@@ -1,14 +1,14 @@
 # Research library
 
-113 sources · 50 topics · [Ingestion log](log.md)
+113 sources · 55 topics · [Ingestion log](log.md)
 
 ## Topics
 
 - [ai ml](topics/ai-ml-8a42b11325.md) (33)
 - [language models](topics/language-models-442e56863b.md) (31)
-- [agents](topics/agents-8c70b25cbb.md) (26)
-- [code repository](topics/code-repository-4363193237.md) (19)
+- [agents](topics/agents-8c70b25cbb.md) (27)
 - [machine learning](topics/machine-learning-dcaa8e5ecb.md) (19)
+- [code repository](topics/code-repository-4363193237.md) (18)
 - [framework](topics/framework-06a61df042.md) (17)
 - [programming](topics/programming-ab2620f9b7.md) (17)
 - [academic](topics/academic-b8a98203ec.md) (12)
@@ -24,11 +24,15 @@
 - [research](topics/research-66f62d1807.md) (2)
 - [research paper](topics/research-paper-a94f476398.md) (2)
 - [agent memory](topics/agent-memory-05e5457002.md) (1)
+- [ai agent skills](topics/ai-agent-skills-13c307a84e.md) (1)
 - [ai safety](topics/ai-safety-ce6d9dec5d.md) (1)
 - [article](topics/article-84393add8c.md) (1)
 - [autoregressive](topics/autoregressive-44b2d496ab.md) (1)
 - [chat](topics/chat-31e06f7d89.md) (1)
+- [code analysis](topics/code-analysis-a66f278502.md) (1)
 - [context free grammars](topics/context-free-grammars-07442bdbed.md) (1)
+- [developer tools](topics/developer-tools-47c213598e.md) (1)
+- [diagrams as code](topics/diagrams-as-code-3b3f68cbc2.md) (1)
 - [diffusion](topics/diffusion-151014a3ae.md) (1)
 - [document processing](topics/document-processing-66a16477af.md) (1)
 - [embeddings](topics/embeddings-302049d755.md) (1)
@@ -49,6 +53,7 @@
 - [representation learning](topics/representation-learning-23f4c648f2.md) (1)
 - [robotic manipulation](topics/robotic-manipulation-8d2757c32b.md) (1)
 - [slms](topics/slms-307443fab9.md) (1)
+- [software architecture](topics/software-architecture-5e9136a95e.md) (1)
 - [task delegation](topics/task-delegation-c75aed4c0e.md) (1)
 - [transformer attention](topics/transformer-attention-80aa86c13b.md) (1)
 - [unclassified](topics/unclassified-6c53159145.md) (1)
@@ -57,7 +62,7 @@
 
 ## Sources
 
-- [archify](sources/notes-sources-38af1c23-e6d3-4faa-a4d6-29aa583160-b7edddfedc.md)
+- [Archify: Interactive Architecture Diagram and Codebase Visualization Agent Skill](sources/notes-sources-38af1c23-e6d3-4faa-a4d6-29aa583160-b7edddfedc.md)
 - [VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control](sources/notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md)
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md)
 - [System One models Are Not Better Rerankers](sources/notes-research-papers-2026-11-01-b35dca1a-system-2049d5f5f7.md)

@@ -1403,18 +1403,48 @@
     "whyKeep": ""
   },
   "notes/sources/38af1c23-e6d3-4faa-a4d6-29aa5831603c.md": {
-    "contribution": "",
-    "evidence": [],
-    "guide": null,
-    "insights": [],
-    "limitations": [],
-    "model": null,
-    "sourceSha": "9ca31f99026ce891c90a5c26d695390cd442bc5e",
-    "summary": "",
-    "topics": [
-      "code repository"
+    "contribution": "A JavaScript agent skill and visualization tool for generating interactive diagrams, codebase architecture maps, and pull request walkthroughs as self-contained HTML files.",
+    "evidence": [
+      "Supports 10 diagram types, one-page visual summaries across 4 styles, and exports including 1200x630 PNG route share cards and 1080p video walkthroughs.",
+      "Packages as an agent skill installable via npx skills package manager across targets including Cursor, Claude Code, Codex, and OpenCode.",
+      "Reported over 104,000 GitHub stars and 130,000+ installs on skills.sh as of stable release v3.3.4."
     ],
-    "whyKeep": ""
+    "guide": {
+      "addedValue": "Delivers self-contained, offline-operable HTML diagrams directly from AI agent interactions, eliminating external diagram platform dependencies.",
+      "method": "AI agents invoke the Archify skill to parse text or repository structures, applying schema-based layout rules to compile self-contained interactive HTML documents that support URL-hash-based routing and node inspection.",
+      "nextSteps": [
+        "Suggested: Install the skill via 'npx -y skills@latest add https://archify.si --skill archify --agent cursor' to evaluate local prompt generation.",
+        "Suggested: Execute the repository architecture command on a sample project to measure the accuracy of node clustering and dependency boundaries."
+      ],
+      "openQuestions": [
+        "How reliably does the agent skill detect deep implicit architectural boundaries versus explicit directory/import hierarchies in polyglot codebases?",
+        "What is the maximum graph density and node threshold before the single-file HTML viewer experiences canvas performance degradation?"
+      ],
+      "problem": "Software engineers and technical planners lack lightweight, automated ways to turn codebase structures or plans into interactive, shareable diagrams without manual drawing or reliance on SaaS visual tooling."
+    },
+    "insights": [
+      "Compiles diagrams and architectural overviews into dependency-free, self-contained HTML artifacts that preserve interactive node cards and route tracing without requiring an external viewer installation.",
+      "Integrates into agent environments including Claude Code, Cursor, Codex CLI, OpenCode, and DeepSeek Harness via the skills ecosystem.",
+      "Provides automated code analysis features, including an architecture diagnosis mode, companion PR walkthroughs ('archify-pr'), and export pipelines for 1080p video and 1200x630 share cards.",
+      "Intentionally leaves automated Mermaid translation, hosted cloud diagram sharing, and WYSIWYG drag-and-drop editing out of scope in favor of programmatic schema and prompt-driven rendering."
+    ],
+    "limitations": [
+      "Mermaid parsing, hosted sharing infrastructure, and WYSIWYG canvas editing are intentionally unsupported.",
+      "Reach and route diagrams reflect authored or statically identified code relationships rather than verified dynamic runtime impacts.",
+      "Sandboxed web implementations (such as Claude.ai project skills) depend on environment-specific Node.js runtime access to function."
+    ],
+    "model": "gemini-flash-latest",
+    "sourceSha": "440171f113ac2faf4f807be01dea830c92738637",
+    "summary": "Archify is an open-source JavaScript tool and AI agent skill that translates natural language prompts or codebases into interactive diagrams and single-page summaries. It compiles visual assets into self-contained HTML files and integrates directly with coding environments like Claude Code, Cursor, and Codex CLI to support repository mapping and PR walkthroughs.",
+    "topics": [
+      "agents",
+      "ai agent skills",
+      "code analysis",
+      "developer tools",
+      "diagrams as code",
+      "software architecture"
+    ],
+    "whyKeep": "Archify replaces manual drafting and external hosted diagramming tools by generating portable HTML files that function offline with embedded interactive path exploration. It allows developers to inspect, modify, and document complex architectures directly within existing AI coding agent workflows via conversational prompts."
   },
   "notes/sources/9b82809b-f329-4018-960d-7e798ce0011b.md": {
     "contribution": "A research paper that introduces a manifold-aligned world-action model (VITA-WAM) utilizing Flow Latent Alignment (FLA) for real-time robot visuomotor control.",

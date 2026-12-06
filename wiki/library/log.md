@@ -137,3 +137,7 @@
 ## 2026-12-06 08:04 UTC
 
 - archify · notes/sources/38af1c23-e6d3-4faa-a4d6-29aa5831603c.md
+
+## 2026-12-06 08:04 UTC
+
+- Archify: Interactive Architecture Diagram and Codebase Visualization Agent Skill · notes/sources/38af1c23-e6d3-4faa-a4d6-29aa5831603c.md
