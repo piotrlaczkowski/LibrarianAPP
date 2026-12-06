@@ -24,7 +24,7 @@
 - [research](topics/research-66f62d1807.md) (2)
 - [research paper](topics/research-paper-a94f476398.md) (2)
 - [agent memory](topics/agent-memory-05e5457002.md) (1)
-- [ai agent skills](topics/ai-agent-skills-13c307a84e.md) (1)
+- [ai agents](topics/ai-agents-e748f87506.md) (1)
 - [ai safety](topics/ai-safety-ce6d9dec5d.md) (1)
 - [article](topics/article-84393add8c.md) (1)
 - [autoregressive](topics/autoregressive-44b2d496ab.md) (1)

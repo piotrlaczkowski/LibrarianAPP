@@ -6,60 +6,61 @@ Research brief generated with gemini-flash-latest.
 
 ## Summary
 
-Archify is an open-source JavaScript tool and AI agent skill that translates natural language prompts or codebases into interactive diagrams and single-page summaries. It compiles visual assets into self-contained HTML files and integrates directly with coding environments like Claude Code, Cursor, and Codex CLI to support repository mapping and PR walkthroughs.
+Archify is an open-source JavaScript tool and AI agent skill that translates natural language descriptions or codebases into interactive diagrams and single-page technical explainers. It integrates with AI coding environments including Cursor, Claude Code, Codex, and DeepSeek Harness, relying on a typed JSON intermediate representation and automated pre-delivery validation. The tool produces self-contained HTML files capable of interactive path tracing, static code analysis, and story video exports.
 
 ## Main contribution
 
-A JavaScript agent skill and visualization tool for generating interactive diagrams, codebase architecture maps, and pull request walkthroughs as self-contained HTML files.
+A JavaScript CLI tool and agent skill for generating interactive system diagrams, codebase visual diagnoses, and single-page technical explainers from text prompts or repository analysis.
 
 ## Why keep it
 
-Archify replaces manual drafting and external hosted diagramming tools by generating portable HTML files that function offline with embedded interactive path exploration. It allows developers to inspect, modify, and document complex architectures directly within existing AI coding agent workflows via conversational prompts.
+Archify eliminates the fragility of unvalidated diagram scripts and static image exports by rendering interactive, self-contained HTML artifacts directly inside developer workflows. It enforces correctness through atomic validation checks that return structured repair receipts instead of unguided model retries, while supporting features like 3D codebase dependency mapping and PR diff walkthroughs.
 
 ## Takeaways
 
-- Compiles diagrams and architectural overviews into dependency-free, self-contained HTML artifacts that preserve interactive node cards and route tracing without requiring an external viewer installation.
-- Integrates into agent environments including Claude Code, Cursor, Codex CLI, OpenCode, and DeepSeek Harness via the skills ecosystem.
-- Provides automated code analysis features, including an architecture diagnosis mode, companion PR walkthroughs ('archify-pr'), and export pipelines for 1080p video and 1200x630 share cards.
-- Intentionally leaves automated Mermaid translation, hosted cloud diagram sharing, and WYSIWYG drag-and-drop editing out of scope in favor of programmatic schema and prompt-driven rendering.
+- Utilizes a typed JSON intermediate representation (IR) subject to atomic schema, layout, and route clearance validation prior to delivery.
+- Outputs completely self-contained offline HTML/SVG files supporting upstream/downstream reach tracing, route inspection, and role comparisons.
+- Features built-in multi-language static analysis ('Architecture Diagnosis') for JS/TS, Python, Java, Go, Rust, C, and C++ to map circular dependencies and hotspots into 2D star maps and 3D visual models.
+- Provides dedicated review mechanisms including Architecture Delta comparisons, PR walkthrough annotations, and 1080p 60fps guided story video exports.
 
 ## Evidence
 
-- Supports 10 diagram types, one-page visual summaries across 4 styles, and exports including 1200x630 PNG route share cards and 1080p video walkthroughs.
-- Packages as an agent skill installable via npx skills package manager across targets including Cursor, Claude Code, Codex, and OpenCode.
-- Reported over 104,000 GitHub stars and 130,000+ installs on skills.sh as of stable release v3.3.4.
+- Supports 10 distinct diagram types: Architecture, Workflow, Sequence, Data Flow, Lifecycle, ERD, Class, Tree, Timeline, and Waterfall.
+- Performs static code analysis across JS/TS, Python, Java, Go, Rust, C, and C++ to identify dependency cycles and complexity hotspots.
+- Exports interactive self-contained HTML files, 1200x630 share cards, and 1080p 60 fps video in WebM or MP4 formats.
+- Integrates across five major agent interfaces: Cursor, Codex, Claude Code, OpenCode, and GitHub Copilot, alongside a DeepSeek Harness plugin.
 
 ## Limitations
 
-- Mermaid parsing, hosted sharing infrastructure, and WYSIWYG canvas editing are intentionally unsupported.
-- Reach and route diagrams reflect authored or statically identified code relationships rather than verified dynamic runtime impacts.
-- Sandboxed web implementations (such as Claude.ai project skills) depend on environment-specific Node.js runtime access to function.
+- Does not inspect live runtime environments or cloud infrastructure; visual models are strictly derived from authored facts or static dependency parsing.
+- Architecture Delta explicitly avoids calculating merge safety, operational impact, or execution risk.
+- Mermaid script parsing, WYSIWYG editing, and cloud-hosted collaboration are intentionally out of project scope.
 
 ## Problem
 
-Software engineers and technical planners lack lightweight, automated ways to turn codebase structures or plans into interactive, shareable diagrams without manual drawing or reliance on SaaS visual tooling.
+Software developers and AI agents lack deterministic, validated tools to translate codebase structures and technical flows into interactive, shareable diagrams without relying on brittle diagram syntax or static image rendering.
 
 ## Approach
 
-AI agents invoke the Archify skill to parse text or repository structures, applying schema-based layout rules to compile self-contained interactive HTML documents that support URL-hash-based routing and node inspection.
+Translates natural language or code structure into a typed JSON intermediate representation, runs layout and collision validation rules, provides machine-readable repair instructions on failure, and compiles the result into an offline HTML viewer.
 
 ## Added value
 
-Delivers self-contained, offline-operable HTML diagrams directly from AI agent interactions, eliminating external diagram platform dependencies.
+Provides validated, interactive single-file HTML visualizations with built-in dependency diagnostics and automated PR review flows over static syntax-based formats like Mermaid.
 
 ## Try next
 
-- Suggested: Install the skill via 'npx -y skills@latest add https://archify.si --skill archify --agent cursor' to evaluate local prompt generation.
-- Suggested: Execute the repository architecture command on a sample project to measure the accuracy of node clustering and dependency boundaries.
+- Install the skill via npx into a local agent environment such as Cursor or Claude Code and verify setup using the 'node bin/archify.mjs doctor' command.
+- Execute Architecture Diagnosis against a target multi-module repository to inspect static dependency cycles and evaluate the generated 3D Atlas view.
 
 ## Open questions
 
-- How reliably does the agent skill detect deep implicit architectural boundaries versus explicit directory/import hierarchies in polyglot codebases?
-- What is the maximum graph density and node threshold before the single-file HTML viewer experiences canvas performance degradation?
+- How does the automatic layout engine scale when handling deeply nested architectures or repositories with thousands of inter-module dependencies?
+- What is the automated recovery success rate when LLM agents iteratively repair invalid JSON IR using the machine-readable diagnostic receipts?
 
 ## Topics
 
-[agents](../topics/agents-8c70b25cbb.md) · [ai agent skills](../topics/ai-agent-skills-13c307a84e.md) · [code analysis](../topics/code-analysis-a66f278502.md) · [developer tools](../topics/developer-tools-47c213598e.md) · [diagrams as code](../topics/diagrams-as-code-3b3f68cbc2.md) · [software architecture](../topics/software-architecture-5e9136a95e.md)
+[agents](../topics/agents-8c70b25cbb.md) · [ai agents](../topics/ai-agents-e748f87506.md) · [code analysis](../topics/code-analysis-a66f278502.md) · [developer tools](../topics/developer-tools-47c213598e.md) · [diagrams as code](../topics/diagrams-as-code-3b3f68cbc2.md) · [software architecture](../topics/software-architecture-5e9136a95e.md)
 
 ## Related sources
 
