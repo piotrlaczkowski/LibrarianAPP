@@ -133,3 +133,7 @@
 ## 2026-12-04 18:42 UTC
 
 - VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control · notes/sources/9b82809b-f329-4018-960d-7e798ce0011b.md
+
+## 2026-12-06 08:04 UTC
+
+- archify · notes/sources/38af1c23-e6d3-4faa-a4d6-29aa5831603c.md

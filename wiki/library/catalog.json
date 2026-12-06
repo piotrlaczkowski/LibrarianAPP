@@ -1402,6 +1402,20 @@
     ],
     "whyKeep": ""
   },
+  "notes/sources/38af1c23-e6d3-4faa-a4d6-29aa5831603c.md": {
+    "contribution": "",
+    "evidence": [],
+    "guide": null,
+    "insights": [],
+    "limitations": [],
+    "model": null,
+    "sourceSha": "9ca31f99026ce891c90a5c26d695390cd442bc5e",
+    "summary": "",
+    "topics": [
+      "code repository"
+    ],
+    "whyKeep": ""
+  },
   "notes/sources/9b82809b-f329-4018-960d-7e798ce0011b.md": {
     "contribution": "A research paper that introduces a manifold-aligned world-action model (VITA-WAM) utilizing Flow Latent Alignment (FLA) for real-time robot visuomotor control.",
     "evidence": [

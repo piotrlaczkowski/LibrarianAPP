@@ -1,14 +1,14 @@
 # Research library
 
-112 sources · 50 topics · [Ingestion log](log.md)
+113 sources · 50 topics · [Ingestion log](log.md)
 
 ## Topics
 
 - [ai ml](topics/ai-ml-8a42b11325.md) (33)
 - [language models](topics/language-models-442e56863b.md) (31)
 - [agents](topics/agents-8c70b25cbb.md) (26)
+- [code repository](topics/code-repository-4363193237.md) (19)
 - [machine learning](topics/machine-learning-dcaa8e5ecb.md) (19)
-- [code repository](topics/code-repository-4363193237.md) (18)
 - [framework](topics/framework-06a61df042.md) (17)
 - [programming](topics/programming-ab2620f9b7.md) (17)
 - [academic](topics/academic-b8a98203ec.md) (12)
@@ -57,6 +57,7 @@
 
 ## Sources
 
+- [archify](sources/notes-sources-38af1c23-e6d3-4faa-a4d6-29aa583160-b7edddfedc.md)
 - [VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control](sources/notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md)
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md)
 - [System One models Are Not Better Rerankers](sources/notes-research-papers-2026-11-01-b35dca1a-system-2049d5f5f7.md)

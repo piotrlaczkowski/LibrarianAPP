@@ -2,6 +2,7 @@
 
 [Library index](../index.md)
 
+- [archify](../sources/notes-sources-38af1c23-e6d3-4faa-a4d6-29aa583160-b7edddfedc.md)
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](../sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md) — Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU. - continuousintelligence/ci
 - [GitHub - bilawalsidhu/gods-eye-view: A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.](../sources/notes-code-repositories-2026-08-29-d7f51632-gith-4478ba849f.md) — A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. - bilawalsidhu/gods-eye-view
 - [GitHub - teamchong/pxpipe: cut Fable 5 token usage by rendering text context as images](../sources/notes-code-repositories-2026-07-14-591082c0-gith-92b8b46599.md) — cut Fable 5 token usage by rendering text context as images - teamchong/pxpipe
