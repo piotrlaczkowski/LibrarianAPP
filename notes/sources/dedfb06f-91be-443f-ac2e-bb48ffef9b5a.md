@@ -3,17 +3,17 @@ notesapp: 2
 id: "DEDFB06F-91BE-443F-AC2E-BB48FFEF9B5A"
 title: "blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender"
 url: "https://github.com/TiElixir/blender-anything"
-tags: ["3d-reconstruction","camera-tracking","blender","agent-skills","computer-vision"]
+tags: ["3D Reconstruction","Blender","AI Agent Skills","Camera Tracking","Photogrammetry"]
 category: "Code Repository"
 date: "2026-12-20"
 created: "2026-12-20T11:29:44Z"
-modified: "2026-12-20T11:29:55Z"
-summary: "blender-anything is a Python-based coding agent skill and toolkit designed to reconstruct real-world metric 3D scenes in Blender from smartphone videos. By pairing visual tracking with user-provided reference measurements, robot vacuum floor plans, or LiDAR scans, it reconstructs editable scene geometry, matches camera paths, and estimates lighting while maintaining an explicit log of measured versus guessed features."
-whatIsIt: "A Python and Claude Code agent skill and toolset for reconstructing metric 3D scenes in Blender from smartphone video footage."
-whyAdvantageous: "It addresses the lack of structured, editable geometry in standard novel-view synthesis by generating native Blender assets (meshes, matched cameras, lighting) scaled to real units (meters). It improves transparency by tagging dimensions as measured, estimated, or guessed with associated error margins, and supports external cross-checks like LiDAR scans and robot vacuum floor plans."
-keyInsights: ["Uses an iterative mark-solve-build-match-compare loop to compute camera trajectories, adjust exposure, and construct native Blender geometry.","Derives real-world scale using minimal reference inputs, such as a single known dimension (e.g., a 60 cm floor tile), LiDAR scans, or 2D robot vacuum maps.","Separates verified spatial data from generative approximations, explicitly labelling objects with centimeter-level confidence or marking unobserved geometry as guesses.","Includes standalone utility scripts (e.g., frames.py, solve_scene.py, fit_look.py) that operate independently of an LLM agent."]
-potentialApplications: "VFX set extension, matchmoving, architectural visualization from mobile video, room-scale game environment generation, and interior design planning."
-impactStatement: "Demonstrates how LLM coding agents can automate tedious camera tracking and metric scene layout in Blender, though processing is iterative, time-intensive (up to an hour or more per room), and prone to failure on non-rigid or reflective environments."
+modified: "2026-12-20T11:30:46Z"
+summary: "blender-anything is an agent skill and Python toolkit that reconstructs metric 3D Blender scenes from standard smartphone videos. It works iteratively by having an AI coding agent mark feature points, calculate camera poses, match exposure and lighting, and explicitly label reconstructed dimensions as measured, estimated, or guessed."
+whatIsIt: "A Python-based agent skill and script toolkit for reconstructing editable, real-world metric 3D scenes in Blender from smartphone video."
+whyAdvantageous: "Unlike unscaled photogrammetry point clouds or opaque neural radiance fields, blender-anything generates native, editable Blender geometry scaled in meters using visual cues, tile dimensions, or robot vacuum maps. It automates lighting and exposure matching while explicitly flagging measurement uncertainties and distinguishing confirmed geometry from speculative guesses."
+keyInsights: ["Operates via an iterative solve-and-critique loop where an AI agent extracts frames, tracks points, executes optimization scripts, and refines models against rendered comparisons.","Integrates multimodal geometric priors, allowing phone LiDAR scans or robot vacuum floor plans to calibrate scale and verify wall angles.","Maintains an explicit audit trail of spatial confidence, categorizing every generated object as measured, estimated, or guessed with metric error margins.","Produces standard, editable Blender geometry, materials, and camera paths rather than static dense point meshes."]
+potentialApplications: "Interior architecture visualization, digital twin generation from handheld phone walkthroughs, VFX background plate reconstruction, and robot simulation environments derived from vacuum floor plans."
+impactStatement: "The tool illustrates how LLM coding agents can automate complex photogrammetric layout and camera tracking workflows into editable CAD assets, though execution requires significant compute time and complex scenes still rely on manual intervention."
 annotation: null
 captureStage: "enriched"
 archived: false
@@ -24,7 +24,7 @@ citations: null
 researchSlot: null
 researchRequest: null
 isPinned: null
-assessment: {"date":819458995.112676,"evidence":["Evaluated on two synthetic benchmarks (night room and courtyard), solving 24 of 24 cameras with typical position errors of 0.8 cm and 1.6 cm, and focal lengths within 4–2 pixels of ground truth (true 640 px).","Exposure matching on synthetic scenes recovered true values within 0.2 stops (night room) and 0.01 stops (courtyard).","On a real 33-second video clip, solved 32 of 38 frames from rough initial guesses with median mark errors of 1.6 pixels and room dimensions within ~5% of a hand-tuned solve."],"guide":{"addedValue":"Unlike raw photogrammetry or neural radiance fields, outputs native editable Blender geometry, matches illumination and camera moves, and explicitly labels measurement uncertainty instead of silently hallucinating occluded geometry.","method":"Extracts keyframes from video, marks key visual features across frames, solves joint camera poses and geometry, cross-references external geometric constraints (known sizes, 2D floor plans, or LiDAR scans), and iteratively builds Blender geometry with fitted lighting and error labels.","nextSteps":["Clone the repository and run the courtyard benchmark example via Claude Code using the provided sample script and video.","Evaluate cross-agent compatibility by executing the skill using an alternative agent platform that supports SKILL.md."],"openQuestions":["How reliably can the solver converge without human correction when input videos contain high motion blur or rapid camera rotations?","Can third-party photogrammetry exports and varying iOS LiDAR implementations integrate reliably across diverse mobile device models?"],"problem":"3D artists and developers lack an easy way to convert casual phone videos into cleanly structured, editable, and metrically accurate 3D scenes in Blender without manual tracking or uneditable neural point clouds."},"limitations":["Fails or performs poorly on organic or unstructured geometry (trees, terrain), water, crowds, mirrors, and glass walls.","Not an automated one-click system; runs an iterative loop that can take an hour or more per complex room and often requires human intervention or render refinement.","Only tested with Claude Code running Claude Opus 5.5; support for other agent runners remains unverified."],"model":"gemini-flash-latest"}
+assessment: {"date":819459045.592976,"evidence":["On synthetic benchmark footage with simulated human error, solved 24 of 24 camera poses with a 0.8 cm position error in a night room and 1.6 cm error in an outdoor courtyard.","On a real 33-second smartphone clip, 32 of 38 frames solved from initial guesses with a median marking error of 1.6 pixels, matching room dimensions from a hand-tuned solve within roughly 5%.","A robot vacuum 2D floor map scale aligned with measured floor tiles within approximately 5%."],"guide":{"addedValue":"Converts consumer handheld video directly into native, editable Blender assets with explicit tracking of metric uncertainty, rather than generating fixed, uneditable point clouds or NeRF volumes.","method":"An AI coding agent coordinates Python utility scripts to extract frames, solve multi-view camera poses and planes against reference sizes (or vacuum maps), fit camera exposure and lens glow, and iteratively reduce visual discrepancies between rendered views and original video frames.","nextSteps":["Install the plugin in Claude Code and test on a simple indoor video containing a known reference object to evaluate solver convergence.","Evaluate cross-compatibility with alternative LLM agent frameworks using the standalone skills and Python script interfaces."],"openQuestions":["Can the iterative agent loop converge reliably on cluttered real-world environments without requiring manual user corrections?","How accurately can the solver maintain metric scale when relying solely on visual cues without secondary vacuum maps or LiDAR scans?"],"problem":"3D animators and developers face complex, labor-intensive workflows when attempting to convert standard smartphone video into metric-accurate, editable 3D scenes."},"limitations":["Reconstruction is not real-time or one-click; an agent can take an hour or more cycling through marking, error logs, and re-renders for a detailed room.","The showcase demonstration room required multiple rounds of manual corrections and hand-refined camera path alignment.","Performance degrades severely on specular, transparent, or non-rigid surfaces like mirrors, glass walls, water, foliage, and crowds.","Tested and verified only with Claude Code running Claude Opus 5.5; alternate agent harnesses and third-party phone LiDAR exports remain untested."],"model":"gemini-flash-latest"}
 ---
 
 # blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender
@@ -33,64 +33,65 @@ assessment: {"date":819458995.112676,"evidence":["Evaluated on two synthetic ben
 
 ## Summary
 
-blender-anything is a Python-based coding agent skill and toolkit designed to reconstruct real-world metric 3D scenes in Blender from smartphone videos. By pairing visual tracking with user-provided reference measurements, robot vacuum floor plans, or LiDAR scans, it reconstructs editable scene geometry, matches camera paths, and estimates lighting while maintaining an explicit log of measured versus guessed features.
+blender-anything is an agent skill and Python toolkit that reconstructs metric 3D Blender scenes from standard smartphone videos. It works iteratively by having an AI coding agent mark feature points, calculate camera poses, match exposure and lighting, and explicitly label reconstructed dimensions as measured, estimated, or guessed.
 
 ## Main contribution
 
-A Python and Claude Code agent skill and toolset for reconstructing metric 3D scenes in Blender from smartphone video footage.
+A Python-based agent skill and script toolkit for reconstructing editable, real-world metric 3D scenes in Blender from smartphone video.
 
 ## Why keep it
 
-It addresses the lack of structured, editable geometry in standard novel-view synthesis by generating native Blender assets (meshes, matched cameras, lighting) scaled to real units (meters). It improves transparency by tagging dimensions as measured, estimated, or guessed with associated error margins, and supports external cross-checks like LiDAR scans and robot vacuum floor plans.
+Unlike unscaled photogrammetry point clouds or opaque neural radiance fields, blender-anything generates native, editable Blender geometry scaled in meters using visual cues, tile dimensions, or robot vacuum maps. It automates lighting and exposure matching while explicitly flagging measurement uncertainties and distinguishing confirmed geometry from speculative guesses.
 
 ## Takeaways
 
-- Uses an iterative mark-solve-build-match-compare loop to compute camera trajectories, adjust exposure, and construct native Blender geometry.
-- Derives real-world scale using minimal reference inputs, such as a single known dimension (e.g., a 60 cm floor tile), LiDAR scans, or 2D robot vacuum maps.
-- Separates verified spatial data from generative approximations, explicitly labelling objects with centimeter-level confidence or marking unobserved geometry as guesses.
-- Includes standalone utility scripts (e.g., frames.py, solve_scene.py, fit_look.py) that operate independently of an LLM agent.
+- Operates via an iterative solve-and-critique loop where an AI agent extracts frames, tracks points, executes optimization scripts, and refines models against rendered comparisons.
+- Integrates multimodal geometric priors, allowing phone LiDAR scans or robot vacuum floor plans to calibrate scale and verify wall angles.
+- Maintains an explicit audit trail of spatial confidence, categorizing every generated object as measured, estimated, or guessed with metric error margins.
+- Produces standard, editable Blender geometry, materials, and camera paths rather than static dense point meshes.
 
 ## Applications
 
-VFX set extension, matchmoving, architectural visualization from mobile video, room-scale game environment generation, and interior design planning.
+Interior architecture visualization, digital twin generation from handheld phone walkthroughs, VFX background plate reconstruction, and robot simulation environments derived from vacuum floor plans.
 
 ## Impact
 
-Demonstrates how LLM coding agents can automate tedious camera tracking and metric scene layout in Blender, though processing is iterative, time-intensive (up to an hour or more per room), and prone to failure on non-rigid or reflective environments.
+The tool illustrates how LLM coding agents can automate complex photogrammetric layout and camera tracking workflows into editable CAD assets, though execution requires significant compute time and complex scenes still rely on manual intervention.
 
 ## Evidence
 
-- Evaluated on two synthetic benchmarks (night room and courtyard), solving 24 of 24 cameras with typical position errors of 0.8 cm and 1.6 cm, and focal lengths within 4–2 pixels of ground truth (true 640 px).
-- Exposure matching on synthetic scenes recovered true values within 0.2 stops (night room) and 0.01 stops (courtyard).
-- On a real 33-second video clip, solved 32 of 38 frames from rough initial guesses with median mark errors of 1.6 pixels and room dimensions within ~5% of a hand-tuned solve.
+- On synthetic benchmark footage with simulated human error, solved 24 of 24 camera poses with a 0.8 cm position error in a night room and 1.6 cm error in an outdoor courtyard.
+- On a real 33-second smartphone clip, 32 of 38 frames solved from initial guesses with a median marking error of 1.6 pixels, matching room dimensions from a hand-tuned solve within roughly 5%.
+- A robot vacuum 2D floor map scale aligned with measured floor tiles within approximately 5%.
 
 ## Limitations
 
-- Fails or performs poorly on organic or unstructured geometry (trees, terrain), water, crowds, mirrors, and glass walls.
-- Not an automated one-click system; runs an iterative loop that can take an hour or more per complex room and often requires human intervention or render refinement.
-- Only tested with Claude Code running Claude Opus 5.5; support for other agent runners remains unverified.
+- Reconstruction is not real-time or one-click; an agent can take an hour or more cycling through marking, error logs, and re-renders for a detailed room.
+- The showcase demonstration room required multiple rounds of manual corrections and hand-refined camera path alignment.
+- Performance degrades severely on specular, transparent, or non-rigid surfaces like mirrors, glass walls, water, foliage, and crowds.
+- Tested and verified only with Claude Code running Claude Opus 5.5; alternate agent harnesses and third-party phone LiDAR exports remain untested.
 
 ## Problem
 
-3D artists and developers lack an easy way to convert casual phone videos into cleanly structured, editable, and metrically accurate 3D scenes in Blender without manual tracking or uneditable neural point clouds.
+3D animators and developers face complex, labor-intensive workflows when attempting to convert standard smartphone video into metric-accurate, editable 3D scenes.
 
 ## Approach
 
-Extracts keyframes from video, marks key visual features across frames, solves joint camera poses and geometry, cross-references external geometric constraints (known sizes, 2D floor plans, or LiDAR scans), and iteratively builds Blender geometry with fitted lighting and error labels.
+An AI coding agent coordinates Python utility scripts to extract frames, solve multi-view camera poses and planes against reference sizes (or vacuum maps), fit camera exposure and lens glow, and iteratively reduce visual discrepancies between rendered views and original video frames.
 
 ## Added value
 
-Unlike raw photogrammetry or neural radiance fields, outputs native editable Blender geometry, matches illumination and camera moves, and explicitly labels measurement uncertainty instead of silently hallucinating occluded geometry.
+Converts consumer handheld video directly into native, editable Blender assets with explicit tracking of metric uncertainty, rather than generating fixed, uneditable point clouds or NeRF volumes.
 
 ## Try next
 
-Clone the repository and run the courtyard benchmark example via Claude Code using the provided sample script and video.
-Evaluate cross-agent compatibility by executing the skill using an alternative agent platform that supports SKILL.md.
+Install the plugin in Claude Code and test on a simple indoor video containing a known reference object to evaluate solver convergence.
+Evaluate cross-compatibility with alternative LLM agent frameworks using the standalone skills and Python script interfaces.
 
 ## Open questions
 
-How reliably can the solver converge without human correction when input videos contain high motion blur or rapid camera rotations?
-Can third-party photogrammetry exports and varying iOS LiDAR implementations integrate reliably across diverse mobile device models?
+Can the iterative agent loop converge reliably on cluttered real-world environments without requiring manual user corrections?
+How accurately can the solver maintain metric scale when relying solely on visual cues without secondary vacuum maps or LiDAR scans?
 
 ## Content
 
