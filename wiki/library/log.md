@@ -149,3 +149,7 @@
 ## 2026-12-20 11:30 UTC
 
 - blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender · notes/sources/dedfb06f-91be-443f-ac2e-bb48ffef9b5a.md
+
+## 2026-12-20 11:31 UTC
+
+- blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender · notes/sources/dedfb06f-91be-443f-ac2e-bb48ffef9b5a.md

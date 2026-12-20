@@ -1,6 +1,6 @@
 # Research library
 
-114 sources · 59 topics · [Ingestion log](log.md)
+114 sources · 60 topics · [Ingestion log](log.md)
 
 ## Topics
 
@@ -14,9 +14,9 @@
 - [academic](topics/academic-b8a98203ec.md) (12)
 - [retrieval](topics/retrieval-6e51d6a3d9.md) (10)
 - [reasoning](topics/reasoning-0c4d01e81b.md) (6)
-- [computer vision](topics/computer-vision-c1c77e5bab.md) (4)
 - [fine tuning](topics/fine-tuning-e9d7ac6584.md) (4)
 - [genai](topics/genai-c46a930815.md) (4)
+- [computer vision](topics/computer-vision-c1c77e5bab.md) (3)
 - [inference](topics/inference-925733dafd.md) (3)
 - [transformers](topics/transformers-ad9b0702bc.md) (3)
 - [general](topics/general-0feae16d55.md) (2)
@@ -25,7 +25,7 @@
 - [research paper](topics/research-paper-a94f476398.md) (2)
 - [3d reconstruction](topics/3d-reconstruction-4895a0766c.md) (1)
 - [agent memory](topics/agent-memory-05e5457002.md) (1)
-- [agent skills](topics/agent-skills-7189cc442a.md) (1)
+- [ai agent skills](topics/ai-agent-skills-13c307a84e.md) (1)
 - [ai agents](topics/ai-agents-e748f87506.md) (1)
 - [ai safety](topics/ai-safety-ce6d9dec5d.md) (1)
 - [article](topics/article-84393add8c.md) (1)
@@ -49,6 +49,7 @@
 - [mechanistic interpretability](topics/mechanistic-interpretability-7b04d5e9e6.md) (1)
 - [observability](topics/observability-58ee00072e.md) (1)
 - [paper](topics/paper-382635c932.md) (1)
+- [photogrammetry](topics/photogrammetry-a6f939d6e9.md) (1)
 - [platform](topics/platform-d294fcce0c.md) (1)
 - [positional embeddings](topics/positional-embeddings-7c13185e9e.md) (1)
 - [prompt](topics/prompt-cf07194ee2.md) (1)
