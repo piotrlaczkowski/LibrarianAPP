@@ -145,3 +145,7 @@
 ## 2026-12-06 08:22 UTC
 
 - Archify: Interactive Architecture Diagram and Codebase Visualization Agent Skill · notes/sources/38af1c23-e6d3-4faa-a4d6-29aa5831603c.md
+
+## 2026-12-20 11:30 UTC
+
+- blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender · notes/sources/dedfb06f-91be-443f-ac2e-bb48ffef9b5a.md

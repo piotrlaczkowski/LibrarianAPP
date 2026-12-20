@@ -2,6 +2,7 @@
 
 [Library index](../index.md)
 
+- [blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender](../sources/notes-sources-dedfb06f-91be-443f-ac2e-bb48ffef9b-d289fb98d6.md) — A Python and Claude Code agent skill and toolset for reconstructing metric 3D scenes in Blender from smartphone video footage.
 - [Archify: Interactive Architecture Diagram and Codebase Visualization Agent Skill](../sources/notes-sources-38af1c23-e6d3-4faa-a4d6-29aa583160-b7edddfedc.md) — A JavaScript CLI tool and agent skill for generating interactive system diagrams, codebase visual diagnoses, and single-page technical explainers from text prompts or repository analysis.
 - [GitHub - microsoft/agent-governance-toolkit: AI Agent Governance Toolkit — Policy enforcement, zero-](../sources/notes-code-repositories-2026-05-29-077f6bbd-gith-808aeff606.md) — AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.
 - [GitHub - getcompanion-ai/feynman](../sources/notes-code-repositories-2026-04-09-0bd51744-gith-41945b56e8.md) — Contribute to getcompanion-ai/feynman development by creating an account on GitHub. https://www.feynman.is/ The open source AI research agent Reads papers, searches the web, writes drafts, runs experiments, and cites every claim. All locally on your computer.

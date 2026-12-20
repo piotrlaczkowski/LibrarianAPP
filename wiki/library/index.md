@@ -1,12 +1,12 @@
 # Research library
 
-113 sources · 55 topics · [Ingestion log](log.md)
+114 sources · 59 topics · [Ingestion log](log.md)
 
 ## Topics
 
 - [ai ml](topics/ai-ml-8a42b11325.md) (33)
 - [language models](topics/language-models-442e56863b.md) (31)
-- [agents](topics/agents-8c70b25cbb.md) (27)
+- [agents](topics/agents-8c70b25cbb.md) (28)
 - [machine learning](topics/machine-learning-dcaa8e5ecb.md) (19)
 - [code repository](topics/code-repository-4363193237.md) (18)
 - [framework](topics/framework-06a61df042.md) (17)
@@ -14,20 +14,24 @@
 - [academic](topics/academic-b8a98203ec.md) (12)
 - [retrieval](topics/retrieval-6e51d6a3d9.md) (10)
 - [reasoning](topics/reasoning-0c4d01e81b.md) (6)
+- [computer vision](topics/computer-vision-c1c77e5bab.md) (4)
 - [fine tuning](topics/fine-tuning-e9d7ac6584.md) (4)
 - [genai](topics/genai-c46a930815.md) (4)
-- [computer vision](topics/computer-vision-c1c77e5bab.md) (3)
 - [inference](topics/inference-925733dafd.md) (3)
 - [transformers](topics/transformers-ad9b0702bc.md) (3)
 - [general](topics/general-0feae16d55.md) (2)
 - [information](topics/information-dea7111a84.md) (2)
 - [research](topics/research-66f62d1807.md) (2)
 - [research paper](topics/research-paper-a94f476398.md) (2)
+- [3d reconstruction](topics/3d-reconstruction-4895a0766c.md) (1)
 - [agent memory](topics/agent-memory-05e5457002.md) (1)
+- [agent skills](topics/agent-skills-7189cc442a.md) (1)
 - [ai agents](topics/ai-agents-e748f87506.md) (1)
 - [ai safety](topics/ai-safety-ce6d9dec5d.md) (1)
 - [article](topics/article-84393add8c.md) (1)
 - [autoregressive](topics/autoregressive-44b2d496ab.md) (1)
+- [blender](topics/blender-5a80e4ba8e.md) (1)
+- [camera tracking](topics/camera-tracking-636eaab7c2.md) (1)
 - [chat](topics/chat-31e06f7d89.md) (1)
 - [code analysis](topics/code-analysis-a66f278502.md) (1)
 - [context free grammars](topics/context-free-grammars-07442bdbed.md) (1)
@@ -62,6 +66,7 @@
 
 ## Sources
 
+- [blender-anything: Agent-Assisted Metric 3D Scene Reconstruction for Blender](sources/notes-sources-dedfb06f-91be-443f-ac2e-bb48ffef9b-d289fb98d6.md)
 - [Archify: Interactive Architecture Diagram and Codebase Visualization Agent Skill](sources/notes-sources-38af1c23-e6d3-4faa-a4d6-29aa583160-b7edddfedc.md)
 - [VITA-WAM: Manifold-Aligned World-Action Modeling for Real-Time Robot Control](sources/notes-sources-9b82809b-f329-4018-960d-7e798ce001-3718cd0556.md)
 - [GitHub - continuousintelligence/ci: Frontier time-series forecasting, zero setup: ci-proto sees 2M+ steps of history and runs on CPU or GPU.](sources/notes-code-repositories-2026-11-12-c8f6a829-gith-29dcb4195d.md)

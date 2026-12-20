@@ -1490,5 +1490,49 @@
       "world action models"
     ],
     "whyKeep": "Conventional flow matching and diffusion policies begin sampling from uninformative Gaussian priors, requiring many ODE steps and repetitive cross-attention conditioning at each denoising iteration. VITA-WAM solves these bottlenecks by initializing flow matching directly from a learned, compact multimodal observation latent, eliminating per-step conditioning. Consequently, it achieves significant execution speedups (up to 2.10x faster inference) and improves manipulation success rates using single-step action generation without relying on policy distillation."
+  },
+  "notes/sources/dedfb06f-91be-443f-ac2e-bb48ffef9b5a.md": {
+    "contribution": "A Python and Claude Code agent skill and toolset for reconstructing metric 3D scenes in Blender from smartphone video footage.",
+    "evidence": [
+      "Evaluated on two synthetic benchmarks (night room and courtyard), solving 24 of 24 cameras with typical position errors of 0.8 cm and 1.6 cm, and focal lengths within 4–2 pixels of ground truth (true 640 px).",
+      "Exposure matching on synthetic scenes recovered true values within 0.2 stops (night room) and 0.01 stops (courtyard).",
+      "On a real 33-second video clip, solved 32 of 38 frames from rough initial guesses with median mark errors of 1.6 pixels and room dimensions within ~5% of a hand-tuned solve."
+    ],
+    "guide": {
+      "addedValue": "Unlike raw photogrammetry or neural radiance fields, outputs native editable Blender geometry, matches illumination and camera moves, and explicitly labels measurement uncertainty instead of silently hallucinating occluded geometry.",
+      "method": "Extracts keyframes from video, marks key visual features across frames, solves joint camera poses and geometry, cross-references external geometric constraints (known sizes, 2D floor plans, or LiDAR scans), and iteratively builds Blender geometry with fitted lighting and error labels.",
+      "nextSteps": [
+        "Clone the repository and run the courtyard benchmark example via Claude Code using the provided sample script and video.",
+        "Evaluate cross-agent compatibility by executing the skill using an alternative agent platform that supports SKILL.md."
+      ],
+      "openQuestions": [
+        "How reliably can the solver converge without human correction when input videos contain high motion blur or rapid camera rotations?",
+        "Can third-party photogrammetry exports and varying iOS LiDAR implementations integrate reliably across diverse mobile device models?"
+      ],
+      "problem": "3D artists and developers lack an easy way to convert casual phone videos into cleanly structured, editable, and metrically accurate 3D scenes in Blender without manual tracking or uneditable neural point clouds."
+    },
+    "insights": [
+      "Uses an iterative mark-solve-build-match-compare loop to compute camera trajectories, adjust exposure, and construct native Blender geometry.",
+      "Derives real-world scale using minimal reference inputs, such as a single known dimension (e.g., a 60 cm floor tile), LiDAR scans, or 2D robot vacuum maps.",
+      "Separates verified spatial data from generative approximations, explicitly labelling objects with centimeter-level confidence or marking unobserved geometry as guesses.",
+      "Includes standalone utility scripts (e.g., frames.py, solve_scene.py, fit_look.py) that operate independently of an LLM agent."
+    ],
+    "limitations": [
+      "Fails or performs poorly on organic or unstructured geometry (trees, terrain), water, crowds, mirrors, and glass walls.",
+      "Not an automated one-click system; runs an iterative loop that can take an hour or more per complex room and often requires human intervention or render refinement.",
+      "Only tested with Claude Code running Claude Opus 5.5; support for other agent runners remains unverified."
+    ],
+    "model": "gemini-flash-latest",
+    "sourceSha": "7f664e68ca32f3cd43dd59bc63c69ac7b20fb6a9",
+    "summary": "blender-anything is a Python-based coding agent skill and toolkit designed to reconstruct real-world metric 3D scenes in Blender from smartphone videos. By pairing visual tracking with user-provided reference measurements, robot vacuum floor plans, or LiDAR scans, it reconstructs editable scene geometry, matches camera paths, and estimates lighting while maintaining an explicit log of measured versus guessed features.",
+    "topics": [
+      "3d reconstruction",
+      "agent skills",
+      "agents",
+      "blender",
+      "camera tracking",
+      "computer vision"
+    ],
+    "whyKeep": "It addresses the lack of structured, editable geometry in standard novel-view synthesis by generating native Blender assets (meshes, matched cameras, lighting) scaled to real units (meters). It improves transparency by tagging dimensions as measured, estimated, or guessed with associated error margins, and supports external cross-checks like LiDAR scans and robot vacuum floor plans."
   }
 }
